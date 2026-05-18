@@ -1,0 +1,11 @@
+transaction_id,date,customer_id,product_category,amount,region
+1,2023-01-01,101,Electronics,500.00,North
+2,2023-01-01,102,Clothing,50.00,South
+3,2023-01-02,101,Groceries,20.00,North
+4,2023-01-02,103,Electronics,800.00,East
+5,2023-01-03,104,Clothing,120.00,West
+6,2023-01-03,102,Electronics,300.00,South
+7,2023-01-04,105,Groceries,45.00,North
+8,2023-01-04,101,Clothing,75.00,North
+9,2023-01-05,103,Groceries,15.00,East
+10,2023-01-05,105,Electronics,1200.00,North
